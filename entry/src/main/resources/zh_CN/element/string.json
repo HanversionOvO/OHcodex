@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Codex 命令行启动器与使用指南"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Codex"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Codex"
+    }
+  ]
+}

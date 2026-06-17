@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Codex CLI launcher and guide"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Codex"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Codex"
+    }
+  ]
+}

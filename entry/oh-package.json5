@@ -1,0 +1,10 @@
+{
+  "license": "",
+  "devDependencies": {},
+  "author": "",
+  "name": "entry",
+  "description": "Codex CLI launcher/guide entry module",
+  "main": "",
+  "version": "1.0.0",
+  "dependencies": {}
+}

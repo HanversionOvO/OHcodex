@@ -1,0 +1,1 @@
+在HiShell中使用`codex`以及`claude`命令

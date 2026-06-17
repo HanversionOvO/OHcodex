@@ -1,0 +1,11 @@
+{
+  "modelVersion": "5.0.0",
+  "license": "",
+  "devDependencies": {},
+  "author": "",
+  "name": "ohcodex_guide",
+  "description": "Codex CLI launcher/guide for HarmonyOS",
+  "main": "",
+  "version": "1.0.0",
+  "dependencies": {}
+}
